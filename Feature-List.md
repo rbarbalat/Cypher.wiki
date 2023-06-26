@@ -6,14 +6,13 @@ Cypher is a Slack clone, a website for for users to organize themselves into Tea
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like live chat and direct messages).
 * Logged in users are directed to their profile page which displays the Teams they are in.
-* Logged out users are directed to a page to sign in and/or join.
+* Logged out users are directed to a page to a landing page which includes options to sign in and/or join.
 
 ## 2. Live Chat
 
 * Logged in users can post chats to Channels that are inside of one of their teams.
 * Logged in users can edit and delete their own live chats.
 * All users with access to a channel can view the chat history of the channel.
-* All logged in users can view a list of joined Teams.
 
 ## 3. Direct Messages
 
@@ -26,11 +25,13 @@ Cypher is a Slack clone, a website for for users to organize themselves into Tea
 
 * Logged in users can see the Name, members, description (and chat history).
 * Logged in users can create, request to join an existing channel and delete membership in a channel
+* Logged in users can see a list of channels they are in
 
 ## 5. Teams
 
 * Logged in users can see Name, members, description of the Team.
 * Logged in users can create, request to join an existing team and delete membership in a team.
+* All logged in users can view a list of joined Teams.
 
 ## 6. Bonus Features
 
