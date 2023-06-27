@@ -1,1 +1,3 @@
-![database_layout](https://github.com/rbarbalat/Cypher/assets/124331983/269ebe8f-0ec9-4823-a19c-2fa93b5457da)
+
+![database_layout_update](https://github.com/rbarbalat/Cypher/assets/124331983/7a8e3bb1-311a-4da9-bd75-790d025810fe)
+
