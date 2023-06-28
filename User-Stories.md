@@ -11,7 +11,6 @@
       * The form should repopulate with my valid entries (except the password).
       * This allows me to correct the errors without needing to re-enter the valid data.
 ​
-​
 ### Log in
 ​
 * As a registered user, I want to be able to log in to the Cypher application via a log-in form.
@@ -41,6 +40,7 @@
     * This feature ensures that I can easily log out and maintain the security of my information.
 ​
 ### Joining Teams
+
 * As a user, I want to be able to request to join an existing team in the Cypher application.
     * When I navigate to the team list:
         * I should see a list of available teams.
@@ -50,6 +50,7 @@
         * This feature allows me to join teams and collaborate with other members in the shared channels.
 
 ### Creating Teams
+
 * As a user, I want to be able to create a team in the Cypher application and have administrative rights over it.
     * When I am logged in:
         * There should be an option to create a new team.
@@ -57,8 +58,6 @@
         * After submitting the form, the new team should be created, and I should become its admin.
         * I can manage the team, including adding or removing members, creating channels, and deleting the team if needed.
         * This feature enables me to create and control my own team within the application.
-
-
 
 ### Create Channels
 ​
@@ -91,6 +90,7 @@
       * I can delete direct messages that I sent previously.
 
 ### Deleting Teams
+
 * As the team creator, I want to be able to delete my team and all associated channels.
     * When I am logged in and viewing my team:
         * There should be a delete button available.
