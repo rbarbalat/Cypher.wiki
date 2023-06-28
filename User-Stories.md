@@ -81,13 +81,13 @@
       * History of direct messages persists across logins.
       * I can delete direct messages that I sent previously.
 
-Deleting Teams
+### Deleting Teams
     *The team creator can delete his team and all associated channels by clicking a delete button when logged in after confirming his selection.
 
-Deleting Channels
+### Deleting Channels
     *The team admins can delete a channel and all associated live chats.
 
-###Channel Live Chats
+### Channel Live Chats
     * All logged in users can participate in live chats which are visible to all channel members
     * Messages are displayed in chronological order 
     * Users can update and/or delete their live chats
