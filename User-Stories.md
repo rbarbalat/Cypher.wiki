@@ -43,11 +43,11 @@
     * This feature ensures that I can easily log out and maintain the security of my information.
 ​
 ### Joining Teams
-    *As a user, I can request to join an existing team.
-    *Upon approval of my request I have access to all the public channels of the team.
+    * As a user, I can request to join an existing team.
+    * Upon approval of my request I have access to all the public channels of the team.
 
 ### Creating Teams
-    *As a user, I can create a Team, add a team image.
+    * As a user, I can create a Team, add a team image.
     * I have administrative rights over my Team.
 
 
@@ -82,10 +82,10 @@
       * I can delete direct messages that I sent previously.
 
 ### Deleting Teams
-    *The team creator can delete his team and all associated channels by clicking a delete button when logged in after confirming his selection.
+    * The team creator can delete his team and all associated channels by clicking a delete button when logged in after confirming his selection.
 
 ### Deleting Channels
-    *The team admins can delete a channel and all associated live chats.
+    * The team admins can delete a channel and all associated live chats.
 
 ### Channel Live Chats
     * All logged in users can participate in live chats which are visible to all channel members
