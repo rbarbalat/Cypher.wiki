@@ -90,8 +90,8 @@ Deleting Channels
 ###Channel Live Chats
     * All logged in users can participate in live chats which are visible to all channel members
     * Messages are displayed in chronological order 
-   * Users can update and/or delete their live chats
-   * The user who posted the chat has his name displayed next to the message.
+    * Users can update and/or delete their live chats
+    * The user who posted the chat has his name displayed next to the message.
 
 
 
